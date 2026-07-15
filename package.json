@@ -1,0 +1,10 @@
+{
+  "name": "demo-angular-app",
+  "version": "1.0.0",
+  "description": "Dummy Angular app for CI/CD testing",
+  "scripts": {
+    "build": "mkdir -p dist/angular-app && echo '<h1>Hello from Bajaj Capital Angular Demo!</h1>' > dist/angular-app/index.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
